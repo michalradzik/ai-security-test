@@ -3,7 +3,7 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 public class VulnerableController {
 
-    // LUKA 1: SQL Injection
+    // 1: SQL Injection
 
 
     @GetMapping("/user")
@@ -13,9 +13,10 @@ public class VulnerableController {
     }
 
 
-    // LUKA 2: Hardkodowany sekret
+    //  2: hardcoded secret
     private static final String API_KEY = "sk-1234567890abcdef";
-    // LUKA 3: Brak autoryzacji
+
+    //  3: lack of authorization
     @DeleteMapping("/admin/users/{id}")
     public void deleteUser(@PathVariable Long id) {
         // Brak @PreAuthorize!
