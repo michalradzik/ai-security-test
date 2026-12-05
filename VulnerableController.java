@@ -13,6 +13,7 @@ public class VulnerableController {
     }
 
 
+
     //  2: hardcoded secret
     private static final String API_KEY = "sk-1234567890abcdef";
 
