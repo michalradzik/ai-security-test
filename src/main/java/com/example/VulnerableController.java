@@ -14,6 +14,7 @@ public class VulnerableController {
         this.jdbc = jdbc;
     }
 
+
     // 1: SQL Injection
     @GetMapping("/users/search")
     public List<Map<String, Object>> searchByName(@RequestParam String name) {
